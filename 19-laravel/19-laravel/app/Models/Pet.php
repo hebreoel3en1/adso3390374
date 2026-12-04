@@ -9,5 +9,8 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 
 class Pet extends Model
 {
-    //
+    # Realtionship: One Pet has many Adoption (1:1)
+    public function adoption() {
+        return $this->hasOne(Adoption::class);
+    }
 }
